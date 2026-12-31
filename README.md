@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Título animado (puedes cambiar el color hex sin # en &color= ) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7CE38B&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Eduardo+(dceduargus)+%F0%9F%91%8B;Computer+Engineering+Student;Self-Hosting+%26+Systems+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7CE38B&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Eduardo+%F0%9F%91%8B;Computer+Engineering+Student;Self-Hosting+%26+Systems+Enthusiast" alt="Typing SVG" />
 
 <p>
   <b>Computer Engineering student at Universidad de O'Higgins (Chile)</b><br>
