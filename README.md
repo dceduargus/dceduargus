@@ -45,8 +45,7 @@
 
 ### 📊 GitHub Activity
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=dceduargus&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dceduargus&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img height="150" src="https://streak-stats.demolab.com/?user=dceduargus&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
